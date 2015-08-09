@@ -62,28 +62,28 @@ Self-paced tour in Swirl
 
 ## Vectors
 
-+ atomic vector (same type) , list (multiple types)
-++ ints <- sample(10) ,  which(ints < 2) , ints <= 2 , all(ints > 0) , any(ints == 10)
-++ tf <- num_vect < 1
-+ concatenation :  my_name <- c("my name is", "Mandal") , paste(1:3, c("X", "Y", "Z"), sep = "")
-++ **paste(LETTERS, 1:4, sep = "-")** , x <- c(44, NA, 5, NA)
-++ a vector containing 1000 | draws from a standard normal distribution with y <- rnorm(1000)
-++ **my_data <- sample(c(y, z), 100)**
+* atomic vector (same type) , list (multiple types)
+* ints <- sample(10) ,  which(ints < 2) , ints <= 2 , all(ints > 0) , any(ints == 10)
+* tf <- num_vect < 1
+* concatenation :  my_name <- c("my name is", "Mandal") , paste(1:3, c("X", "Y", "Z"), sep = "")
+* **paste(LETTERS, 1:4, sep = "-")** , x <- c(44, NA, 5, NA)
+* a vector containing 1000 | draws from a standard normal distribution with y <- rnorm(1000)
+* **my_data <- sample(c(y, z), 100)**
 ` my_data`
   `[1]          NA  0.47760567          NA          NA  0.60596908          NA`
   `[7] -0.01895943 -0.11687808          NA          NA          NA  1.18797244  ......`
- * my_na <- is.na(my_data) , sum(my_na)
+* my_na <- is.na(my_data) , sum(my_na)
 > | The trick is to recognize that underneath the surface, R represents TRUE as the
 > | number 1 and FALSE as the number 0. Therefore, if we take the sum of a bunch of
 > | TRUEs and FALSEs, we get the total number of TRUEs.
-+ subset of vector :  x[1:10]
-+ find only valid x values :  **y <- x[!is.na(x)]** , only positive values : **y[y > 0]**  OR  **x[!is.na(x) & x > 0]**
-++ find 3rd, 5th, and 7th elements of x :  x[c(3, 5, 7)]
-++ all elements except 2nd and 10th : x[c(-2, -10)] , x[-c(2, 10)]
-++ create a numeric vector with three named elements using vect <- c(foo = 11, bar= 2, norf = NA)
-++ dynamically add the names to vector elems : vect2 <- c(11, 2, NA) , names(vect2) <- c("foo", "bar", "norf")
-++ check if identical : identical(vect, vect2) , find : vect["bar"]
-++ vector of booleans : TRUE | c(TRUE, FALSE, FALSE).
+* subset of vector :  x[1:10]
+* find only valid x values :  **y <- x[!is.na(x)]** , only positive values : **y[y > 0]**  OR  **x[!is.na(x) & x > 0]**
+* find 3rd, 5th, and 7th elements of x :  x[c(3, 5, 7)]
+** all elements except 2nd and 10th : x[c(-2, -10)] , x[-c(2, 10)]
+** create a numeric vector with three named elements using vect <- c(foo = 11, bar= 2, norf = NA)
+** dynamically add the names to vector elems : vect2 <- c(11, 2, NA) , names(vect2) <- c("foo", "bar", "norf")
+** check if identical : identical(vect, vect2) , find : vect["bar"]
+** vector of booleans : TRUE | c(TRUE, FALSE, FALSE).
 
 ## Matrices and Data Frames
  
