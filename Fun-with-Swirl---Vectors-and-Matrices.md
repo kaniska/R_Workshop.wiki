@@ -62,9 +62,10 @@ Self-paced tour in Swirl
 + rep(9, times = 15) , rep(c(0, 1, 2), times = 10)
 
 ## Vectors
-+ atomic vector (same type)
+
++ atomic vector (same type) , list (multiple types)
+++ ints <- sample(10) ,  which(ints < 2) , ints <= 2 , all(ints > 0) , any(ints == 10)
 ++ tf <- num_vect < 1
-+ list (multiple types)
 + concatenation :  my_name <- c("my name is", "Mandal") , paste(1:3, c("X", "Y", "Z"), sep = "")
 ++ **paste(LETTERS, 1:4, sep = "-")** , x <- c(44, NA, 5, NA)
 ++ a vector containing 1000 | draws from a standard normal distribution with y <- rnorm(1000)
@@ -83,16 +84,20 @@ Self-paced tour in Swirl
 ++ create a numeric vector with three named elements using vect <- c(foo = 11, bar= 2, norf = NA)
 ++ dynamically add the names to vector elems : vect2 <- c(11, 2, NA) , names(vect2) <- c("foo", "bar", "norf")
 ++ check if identical : identical(vect, vect2) , find : vect["bar"]
-## Matrices and Data Frames 
+++ vector of booleans : TRUE | c(TRUE, FALSE, FALSE).
+
+## Matrices and Data Frames
+ 
 + **set the dimension of a vector** dim(my_vector) <- c(4, 5) 
 + we have converted the vector into MATRIX :  class(my_vector) => matrix
 + my_matrix2 <- matrix(1:20, nrow=4, ncol=5) 
 + convert data type to strings : patients <- c("Bill", "Gina", "Kelly", "Sean") , cbind(patients, my_matrix)  [implicit coercion]  ... but we lose data integrity 
-+ my_data <- data.frame(patients, my_matrix)
++ my_data <- data.frame(patients, my_matrix) ... multiple types are stored ...
 |  patients X1 X2 X3 X4 X5
 |  1     Bill  1  5  9 13 17
 |  2     Gina  2  6 10 14 18
 |  3    Kelly  3  7 11 15 19
 |  4     Sean  4  8 12 16 20
-+ 
++ let the strings be used only as col names
+++ cnames <- c("patient", "age", "weight", "bp", "rating", "test") , colnames(my_data) <- cnames
  
