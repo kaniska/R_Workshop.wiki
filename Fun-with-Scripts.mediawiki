@@ -1,5 +1,5 @@
-# Self-paced tour in Swirl
-R Shell ::
+Self-paced tour in Swirl
++R Shell ::
 +install.packages("swirl")
 +library(swirl)
 +swirl()
