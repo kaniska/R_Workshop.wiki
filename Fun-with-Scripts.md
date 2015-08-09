@@ -1,8 +1,8 @@
 Self-paced tour in Swirl
-+R Shell ::
-+install.packages("swirl")
-+library(swirl)
-+swirl()
++ R Shell ::
++ install.packages("swirl")
++ library(swirl)
++ swirl()
 
 ---------
 
@@ -24,9 +24,9 @@ Self-paced tour in Swirl
 
 -----------
 
--basics : x <- 5 + 7 ,  'x gets 5 plus 7'
--create a vector :  z <- c(1.1, 9, 3.14)  , quick help :  ?c
-**z = 1.10 9.00 3.14
+- basics : x <- 5 + 7 , 'x gets 5 plus 7'
+- create a vector :  z <- c(1.1, 9, 3.14)  , quick help :  ?c
+-- z = 1.10 9.00 3.14
 -combine vectors
 **c(z, 555, z) -> 1.10   9.00   3.14 555.00   1.10   9.00   3.14
 *numerical operations
