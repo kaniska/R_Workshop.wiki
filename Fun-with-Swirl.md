@@ -78,6 +78,21 @@ Self-paced tour in Swirl
 | TRUEs and FALSEs, we get the total number of TRUEs.
 + subset of vector :  x[1:10]
 + find only valid x values :  **y <- x[!is.na(x)]** , only positive values : **y[y > 0]**  OR  **x[!is.na(x) & x > 0]**
-+ 
+++ find 3rd, 5th, and 7th elements of x :  x[c(3, 5, 7)]
+++ all elements except 2nd and 10th : x[c(-2, -10)] , x[-c(2, 10)]
+++ create a numeric vector with three named elements using vect <- c(foo = 11, bar= 2, norf = NA)
+++ dynamically add the names to vector elems : vect2 <- c(11, 2, NA) , names(vect2) <- c("foo", "bar", "norf")
+++ check if identical : identical(vect, vect2) , find : vect["bar"]
+## Matrices and Data Frames 
++ **set the dimension of a vector** dim(my_vector) <- c(4, 5) 
++ we have converted the vector into MATRIX :  class(my_vector) => matrix
++ my_matrix2 <- matrix(1:20, nrow=4, ncol=5) 
++ convert data type to strings : patients <- c("Bill", "Gina", "Kelly", "Sean") , cbind(patients, my_matrix)  [implicit coercion]  ... but we lose data integrity 
++ my_data <- data.frame(patients, my_matrix)
+|  patients X1 X2 X3 X4 X5
+|  1     Bill  1  5  9 13 17
+|  2     Gina  2  6 10 14 18
+|  3    Kelly  3  7 11 15 19
+|  4     Sean  4  8 12 16 20
 + 
  
