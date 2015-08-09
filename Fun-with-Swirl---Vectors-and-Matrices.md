@@ -53,8 +53,7 @@ Self-paced tour in Swirl
 
 ## Sequence
 + pi:10  =>  3.141593 4.141593 .....    same as seq(pi,10)
-| The result is a vector of real numbers starting with pi (3.142...) and
-| increasing in increments of 1
+> The result is a vector of real numbers starting with pi (3.142...) and increasing in increments of 1
 + 15:1  =>  15 14 13 12 ....
 + seq(0, 10, by=0.5) => 0.0  0.5  1.0 ... 10.0 (20 elements)
 + seq(5, 10, length=30) => 5.000000  5.172414  5.344828 .... 10.000000 (30 elements)
@@ -70,13 +69,13 @@ Self-paced tour in Swirl
 ++ **paste(LETTERS, 1:4, sep = "-")** , x <- c(44, NA, 5, NA)
 ++ a vector containing 1000 | draws from a standard normal distribution with y <- rnorm(1000)
 ++ **my_data <- sample(c(y, z), 100)**
-> my_data
-  [1]          NA  0.47760567          NA          NA  0.60596908          NA
-  [7] -0.01895943 -0.11687808          NA          NA          NA  1.18797244  ......
-> my_na <- is.na(my_data) , sum(my_na)
-| The trick is to recognize that underneath the surface, R represents TRUE as the
-| number 1 and FALSE as the number 0. Therefore, if we take the sum of a bunch of
-| TRUEs and FALSEs, we get the total number of TRUEs.
+` my_data`
+  `[1]          NA  0.47760567          NA          NA  0.60596908          NA`
+  `[7] -0.01895943 -0.11687808          NA          NA          NA  1.18797244  ......`
+ * my_na <- is.na(my_data) , sum(my_na)
+> | The trick is to recognize that underneath the surface, R represents TRUE as the
+> | number 1 and FALSE as the number 0. Therefore, if we take the sum of a bunch of
+> | TRUEs and FALSEs, we get the total number of TRUEs.
 + subset of vector :  x[1:10]
 + find only valid x values :  **y <- x[!is.na(x)]** , only positive values : **y[y > 0]**  OR  **x[!is.na(x) & x > 0]**
 ++ find 3rd, 5th, and 7th elements of x :  x[c(3, 5, 7)]
@@ -93,11 +92,11 @@ Self-paced tour in Swirl
 + my_matrix2 <- matrix(1:20, nrow=4, ncol=5) 
 + convert data type to strings : patients <- c("Bill", "Gina", "Kelly", "Sean") , cbind(patients, my_matrix)  [implicit coercion]  ... but we lose data integrity 
 + my_data <- data.frame(patients, my_matrix) ... multiple types are stored ...
-|  patients X1 X2 X3 X4 X5
-|  1     Bill  1  5  9 13 17
-|  2     Gina  2  6 10 14 18
-|  3    Kelly  3  7 11 15 19
-|  4     Sean  4  8 12 16 20
+`|  patients X1 X2 X3 X4 X5`
+`|  1     Bill  1  5  9 13 17`
+`|  2     Gina  2  6 10 14 18`
+`|  3    Kelly  3  7 11 15 19`
+`|  4     Sean  4  8 12 16 20`
 + let the strings be used only as col names
 ++ cnames <- c("patient", "age", "weight", "bp", "rating", "test") , colnames(my_data) <- cnames
  
