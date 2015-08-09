@@ -3,6 +3,7 @@ Self-paced tour in Swirl
 + install.packages("swirl")
 + library(swirl)
 + swirl()
++ install_from_swirl("R Programming")
 
 ---------
 
@@ -48,4 +49,35 @@ Self-paced tour in Swirl
 + dir.create("testdir") , file.create("myTest.R") , list.files()
 + file.exists("mytest.R") , file.info() , file.rename("mytest.R","mytest2.R")
 + dir.create(file.path("testdir2","testdir3"),TRUE,TRUE)
++ my_char <- c("My", "name", "is")
 
+## Sequence
++ pi:10  =>  3.141593 4.141593 .....    same as seq(pi,10)
+| The result is a vector of real numbers starting with pi (3.142...) and
+| increasing in increments of 1
++ 15:1  =>  15 14 13 12 ....
++ seq(0, 10, by=0.5) => 0.0  0.5  1.0 ... 10.0 (20 elements)
++ seq(5, 10, length=30) => 5.000000  5.172414  5.344828 .... 10.000000 (30 elements)
++ seq_along(my_seq) will create a sequence of ints with the same length as my_seq
++ rep(9, times = 15) , rep(c(0, 1, 2), times = 10)
+
+## Vectors
++ atomic vector (same type)
+++ tf <- num_vect < 1
++ list (multiple types)
++ concatenation :  my_name <- c("my name is", "Mandal") , paste(1:3, c("X", "Y", "Z"), sep = "")
+++ **paste(LETTERS, 1:4, sep = "-")** , x <- c(44, NA, 5, NA)
+++ a vector containing 1000 | draws from a standard normal distribution with y <- rnorm(1000)
+++ **my_data <- sample(c(y, z), 100)**
+> my_data
+  [1]          NA  0.47760567          NA          NA  0.60596908          NA
+  [7] -0.01895943 -0.11687808          NA          NA          NA  1.18797244  ......
+> my_na <- is.na(my_data) , sum(my_na)
+| The trick is to recognize that underneath the surface, R represents TRUE as the
+| number 1 and FALSE as the number 0. Therefore, if we take the sum of a bunch of
+| TRUEs and FALSEs, we get the total number of TRUEs.
++ subset of vector :  x[1:10]
++ find only valid x values :  **y <- x[!is.na(x)]** , only positive values : **y[y > 0]**  OR  **x[!is.na(x) & x > 0]**
++ 
++ 
+ 
