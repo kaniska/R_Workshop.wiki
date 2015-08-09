@@ -24,10 +24,10 @@ swirl()
 
 -----------
 
-*basics : x <- 5 + 7 ....  'x gets 5 plus 7'
-*create a vector :  z <- c(1.1, 9, 3.14)  , quick help :  ?c
+-basics : x <- 5 + 7 ....  'x gets 5 plus 7'
+-create a vector :  z <- c(1.1, 9, 3.14)  , quick help :  ?c
 **z = 1.10 9.00 3.14
-*combine vectors
+-combine vectors
 **c(z, 555, z) -> 1.10   9.00   3.14 555.00   1.10   9.00   3.14
 *numerical operations
 **z * 2 + 100  ->  102.20 118.00 106.28
