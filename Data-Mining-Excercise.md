@@ -3,6 +3,7 @@
 
 data frame is always rectangular 
 
+> > str(plants) -> find a structure of the data
 > > class(plants) [1] "data.frame"  , nrow(plants)  , dim(plants) , object.size(plants)
 > >  names(plants) will return a character vector of column
 
