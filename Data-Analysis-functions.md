@@ -73,7 +73,13 @@ variable, then apply a function to the members of each group. The next function 
 > **Group data by each unique value :  table(flags$landmass)**
 
 > Find the proportion of flags containing an animate image WITHIN each landmass group.
-> tapply(flags$animate, flags$landmass, mean)
+** tapply(flags$animate, flags$landmass, mean)
 
-Population summary per landmass :
-> tapply(flags$population, flags$landmass, summary)
+> Population summary per landmass :
+** tapply(flags$population, flags$landmass, summary)
+
+> simulate rolling four six-sided dice: sample(1:6, 4, replace = TRUE) --> 17 10  9  8 20  8 14 16  3 15
+** replaces the number after selection , allow repeating the same number
+
+> sample(1:20, 10) --> 3 20  8 14 11  1  2  4  5 13
+> sample(LETTERS)
