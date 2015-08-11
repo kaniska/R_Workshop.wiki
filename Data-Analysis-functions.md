@@ -83,3 +83,8 @@ variable, then apply a function to the members of each group. The next function 
 
 > sample(1:20, 10) --> 3 20  8 14 11  1  2  4  5 13
 > sample(LETTERS)
+
+-----------------------------------------
+> t2 <- as.POSIXlt(Sys.time()) ,  Sys.time() - t1
+> t2$min , t4 <- strptime(t3, "%B %d, %Y %H:%M")
+> str(unclass(t2)) , months(t1) , quarters(t2)
