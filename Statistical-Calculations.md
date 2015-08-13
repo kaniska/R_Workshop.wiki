@@ -1,4 +1,6 @@
-Probability Distribution ** Since the coin is unfair, we must attach specific probabilities values 0 (tails) and 1 (heads) with a fourth argument, prob = c(0.3, 0.7) ** flips <- sample(c(0,1), 100, replace = TRUE, prob = c(0.3, 0.7)) sum(flips) --> value 72 ( ~70% )
+## Probability Distribution 
+** Since the coin is unfair, we must attach specific probabilities values 0 (tails) and 1 (heads) with a fourth argument, prob = c(0.3, 0.7) 
+** flips <- sample(c(0,1), 100, replace = TRUE, prob = c(0.3, 0.7)) sum(flips) --> value 72 ( ~70% )
 
 The Binomial Distribution
 ** Description ** Density, distribution function, quantile function and random generation for the binomial distribution with parameters size and prob. ** This is conventionally interpreted as the number of ‘successes’ in size trials. ** Usage > dbinom(x, size, prob, log = FALSE) > pbinom(q, size, prob, lower.tail = TRUE, log.p = FALSE) > qbinom(p, size, prob, lower.tail = TRUE, log.p = FALSE) > rbinom(n, size, prob)
