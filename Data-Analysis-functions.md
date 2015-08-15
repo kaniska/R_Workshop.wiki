@@ -1,32 +1,32 @@
 # Data Analysis  (ref : Swirl tutorial)
 ## basic functionalities :  
-> Sys.Date() , mean(c(2, 4, 5)) , sum(c(2, 4, 5)) , unique(c(3, 4, 5, 5, 5, 6, 6))
+Sys.Date() , mean(c(2, 4, 5)) , sum(c(2, 4, 5)) , unique(c(3, 4, 5, 5, 5, 6, 6))
 # concise and convenient means of data analysis
 ## the Split-Apply-Combine strategy for data analysis
 
-Flags dataset from the UCI Machine Learning Repository.
+### Flags dataset from the UCI Machine Learning Repository.
 http://archive.ics.uci.edu/ml/datasets/Flags
 
-head(flags)
+## head(flags)
 > dim(flags)
 [1] 194  30
 > class(flags)
 [1] "data.frame"
 
-> **The lapply() function takes a list as input, applies a function to each element of the list, then returns a list of the same length as the original one**. 
+## **The lapply() function takes a list as input, applies a function to each element of the list, then returns a list of the same length as the original one**. 
 > Since a data frame is really just a list of vectors (you can see this with as.list(flags)), we can use lapply() to apply the class() function to each column of the flags dataset. Let's see it in action!
 
 cls_list <- lapply(flags, class) ... list of data types for each column.
 convert this list into a char vector ...  as.character(cls_list)
 
-now apply the char vector to the class ... cls_vect <- sapply(flags, class)
+## now apply the char vector to the class ... cls_vect <- sapply(flags, class)
 > cls_vect
       name   landmass       zone       area population   language   religion 
   "factor"  "integer"  "integer"  "integer"  "integer"  "integer"  "integer" 
 
-Find number of countries with orange flags : sum(flags$orange) [flag-colors have binary values 1/0 ]
+## find number of countries with orange flags : sum(flags$orange) [flag-colors have binary values 1/0 ]
 
-Repeat the query for all colors --> 
+## repeat the query for all colors --> 
 **flag_colors <- flags[, 11:17] **
 
 Note : , the subsetting command tells R that we want all rows, but only columns 11 through 17
@@ -35,17 +35,17 @@ Note : , the subsetting command tells R that we want all rows, but only columns 
 1   1     1    0    1     1     1      0
 2   1     0    0    1     0     1      0
 
-> **lapply(flag_colors, sum) : Great Trick**
+## **lapply(flag_colors, sum) : Great Trick**
 $red
 [1] 153
 $green
 [1] 91
-> **Use sapply(flag_colors, sum) to return a vector of column sums.**
+## **Use sapply(flag_colors, sum) to return a vector of column sums.**
 red  green   blue   gold  white  black orange 
    153     91     99     91    146     52     26
-> sapply(flag_colors, mean) 
+## sapply(flag_colors, mean) 
 
-> **Lets create another subset and find the min and max values** 
+## **Lets create another subset and find the min and max values** 
 for shape type flag_shapes <- flags[, 19:23] , lapply(flag_shapes, range) 
 shape_mat <- sapply(flag_shapes, range)
 > shape_mat
@@ -70,7 +70,7 @@ lapply(unique_vals, function(elem) elem[2])
 > As a data analyst, you'll often wish to split your data up into groups based on the value of some
 variable, then apply a function to the members of each group. The next function we'll look at, tapply(), does exactly that.
 
-> **Group data by each unique value :  table(flags$landmass)**
+**Group data by each unique value :  table(flags$landmass)**
 
 > Find the proportion of flags containing an animate image WITHIN each landmass group.
 ** tapply(flags$animate, flags$landmass, mean)
@@ -85,6 +85,7 @@ variable, then apply a function to the members of each group. The next function 
 > sample(LETTERS)
 
 -----------------------------------------
+## system functions
 > t2 <- as.POSIXlt(Sys.time()) ,  Sys.time() - t1
 > t2$min , t4 <- strptime(t3, "%B %d, %Y %H:%M")
 > str(unclass(t2)) , months(t1) , quarters(t2)
