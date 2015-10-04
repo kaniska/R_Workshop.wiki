@@ -25,7 +25,7 @@ Welcome to the Data Science R_Workshop wiki!
 — what happens to var X when var Y changes 
 ( randomized causal trials )
 
-##Data Science Process 
+##Data Science  
 ###Data Collection and Sanitization
 Ref : http://sux13.github.io/DataScienceSpCourseNotes/3_GETDATA/Getting_and_Cleaning_Data_Course_Notes.html
 
