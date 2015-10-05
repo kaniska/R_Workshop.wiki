@@ -32,13 +32,21 @@ Welcome to the Data Science R_Workshop Wiki!
 * Reading data from various sources and scraping the Web 
 
 > download.file(url, destfile= "directory/filname.extension", method = "curl")
+
   read.csv()
+
   read.xlsx(path, sheetIndex = 1, ...)
+
   library(XML), doc <- xmlTreeParse(fileUrl, useInternal = TRUE) = loads data\
+
   xpathSApply(rootNode, "//name", xmlValue)
+
   library(jsonlite) , data <- toJSON(dataframe, pretty = TRUE)
+
   dt[,b:=mean(x+w), by=a]
+
   install.packages("RMySQL") , dbGetQuery(db, "select ... ;")
+
   library(httr) , myapp = oath_app("app", key = "consumerKey", secret = "consumerSecret")
 
 ###Data Summarization
