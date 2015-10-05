@@ -30,15 +30,15 @@ Welcome to the Data Science R_Workshop Wiki!
 > Ref : http://sux13.github.io/DataScienceSpCourseNotes/3_GETDATA/Getting_and_Cleaning_Data_Course_Notes.html
 
 * Reading data from various sources and scraping the Web 
-   > download.file(url, destfile= "directory/filname.extension", method = "curl")
-    > read.csv()
-    > read.xlsx(path, sheetIndex = 1, ...)
-    > library(XML), doc <- xmlTreeParse(fileUrl, useInternal = TRUE) = loads data\
-    > xpathSApply(rootNode, "//name", xmlValue)
-    > library(jsonlite) , data <- toJSON(dataframe, pretty = TRUE)
-    > dt[,b:=mean(x+w), by=a]
-    > install.packages("RMySQL") , dbGetQuery(db, "select ... ;")
-    > library(httr) , myapp = oath_app("app", key = "consumerKey", secret = "consumerSecret")
+  > download.file(url, destfile= "directory/filname.extension", method = "curl")
+  > read.csv()
+  > read.xlsx(path, sheetIndex = 1, ...)
+  > library(XML), doc <- xmlTreeParse(fileUrl, useInternal = TRUE) = loads data\
+  > xpathSApply(rootNode, "//name", xmlValue)
+  > library(jsonlite) , data <- toJSON(dataframe, pretty = TRUE)
+  > dt[,b:=mean(x+w), by=a]
+  > install.packages("RMySQL") , dbGetQuery(db, "select ... ;")
+  > library(httr) , myapp = oath_app("app", key = "consumerKey", secret = "consumerSecret")
 
 ###Data Summarization
 > summary(data.frame) , quantile(variable, na.rm = TRUE, probs = c(0.5, 0.75, 0.9))
