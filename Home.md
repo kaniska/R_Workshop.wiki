@@ -30,7 +30,7 @@ Welcome to the Data Science R_Workshop Wiki!
 > Ref : http://sux13.github.io/DataScienceSpCourseNotes/3_GETDATA/Getting_and_Cleaning_Data_Course_Notes.html
 
 * Reading data from various sources and scraping the Web 
-    > download.file(url, destfile= "directory/filname.extension", method = "curl")
+   > download.file(url, destfile= "directory/filname.extension", method = "curl")
     > read.csv()
     > read.xlsx(path, sheetIndex = 1, ...)
     > library(XML), doc <- xmlTreeParse(fileUrl, useInternal = TRUE) = loads data\
