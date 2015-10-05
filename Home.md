@@ -77,8 +77,10 @@ Welcome to the Data Science R_Workshop Wiki!
 
  > approach orthogonal vectors (each vector explains variability) by PCA, ICA and lower rank matrix by 
      SVD
+
 ### Data Reproduction Techniques
 Ref : http://sux13.github.io/DataScienceSpCourseNotes/5_REPDATA/Reproducible_Research_Course_Notes.html
+
 * Define The Question
 >  Data → Applied Statistics → Theoretical Statistics
 
