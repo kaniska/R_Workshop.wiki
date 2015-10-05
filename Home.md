@@ -1,9 +1,9 @@
-Welcome to the Data Science R_Workshop wiki!
+Welcome to the Data Science R_Workshop Wiki!
 
 # Data Science 
-##Descriptive Analysis
+## Descriptive Analysis
 
-— cencus data  ( info on ppl in US  census.gov )
+— census data  ( info on ppl in US  census.gov )
 — google ngram viewer ( observations over time )
 
 ##Exploratory Analysis 
@@ -61,3 +61,49 @@ Ref : http://sux13.github.io/DataScienceSpCourseNotes/4_EXDATA/Exploratory_Data_
   -- e.g. instead of looking at likes/dislikes of 100 movies , we can look at 5 genres of movies 
   -- approach orthogonal vectors (each vector explains variability) by PCA, ICA and lower rank matrix by 
      SVD
+### Data Reproduction Techniques
+Ref : http://sux13.github.io/DataScienceSpCourseNotes/5_REPDATA/Reproducible_Research_Course_Notes.html
+* Define The Question
+**  Data → Applied Statistics → Theoretical Statistics
+** Can I use quantitative characteristics of the emails to classify them as SPAM/HAM?
+* Determine the Ideal Data Set
+** Descriptive = whole population
+** Exploratory = random sample with multiple variables measured
+** Inferential = drawing conclusion from a sample for a larger population, so choosing the right population, and carefully/randomly sampled
+** Predictive = need training and test data sets from the same population to build a model and classifier
+** Causal = (if this is modified, then that happens) experimental data from randomized study
+** Mechanistic = data from all components of system that you want to describe
+* Obtain The Data
+* Clean The Data
+* Exploratory Data Analysis
+
+   library(kernlab)
+   data(spam)
+   set.seed(3435)
+   trainIndicator = rbinom(4601, size = 1, prob = 0.5)
+   table(trainIndicator)
+   trainSpam = spam[trainIndicator == 1, ]
+   testSpam = spam[trainIndicator == 0, ]
+
+* Statistical Modelling/Prediction
+* Interpret and challenge results
+  ** question → data source → processing → analysis → conclusion
+* Synthesize/Write Up and Results
+* Organizing Data Analysis
+
+### Statistical Inference techniques
+-- generate conclusions about a population from a noisy sample
+* Bayesian
+> probability estimate for a hypothesis is updated as additional evidence is acquired
+* Frequencist
+> believes if an experiment is repeated many many times, the resultant percentage of success/something happening defines that population parameter
+** General Probability
+> when A occurs B can not occur (mutually exclusive , but related) P(AUB) = P(A) + P(B)
+> when A and B mutually related , probability of at least one occurs  = P(AUB) = P(A) + P(B) -P(A/\B)
+> when A and B mutually independent  :  P(AUB) = P(A) * P(B)
+> P(E-total)=∑P(E-part)
+> when prob. of an event A depends on prob. of B : P(A∩B) = P(A|B)*P(B)
+** Baye's Rule : 
+> P(B|A)= P(A|B)P(B) / P(A|B)P(B)+P(A|Bc)P(Bc) , where Bc = corresponding probability of event B, P(Bc)=1−P(B)
+** Random Variables
+> rbinom(), rnorm(), rgamma(), rpois(), runif()
